@@ -509,12 +509,15 @@ This lab allowed me to understand how GPT-2 processes
 text, represents token positions and predicts the
 next token.
 
+
 The perplexity experiments showed the importance of
 word order and the influence of the training language.
+
 
 What I found particularly interesting was that beam
 search produced a more repetitive text than greedy
 decoding, despite exploring more candidate sequences.
+
 The sampling experiments also showed how generation
 parameters affect diversity, repetition and coherence.
 
