@@ -1,6 +1,6 @@
 # Lab 1 - Language Models
 
-**Student:** Zayneb Fathalli  
+Zayneb Fathalli  
 **Course:** CSC8614 - Language Models
 
 ## Exercise 1 - Experimental setup
