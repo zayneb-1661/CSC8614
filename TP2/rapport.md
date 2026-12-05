@@ -7,8 +7,7 @@
 ## 1. Experimental setup
 
 The experiments were performed on the Arcadia Slurm
-cluster using the corrected notebook provided by
-the instructor on December 4, 2026.
+cluster using the corrected notebook .
 
 ### Environment
 
