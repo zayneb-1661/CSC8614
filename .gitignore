@@ -7,3 +7,11 @@ venv/
 *.pt
 *.bin
 *.safetensors
+
+# TP2 - Downloaded model weights and datasets
+/TP2/gpt2_weights/
+/TP2/sms_spam_collection/
+/TP2/sms_spam_collection.zip
+/TP2/ci2.zip
+/TP2/train.csv
+/TP2/test.csv
