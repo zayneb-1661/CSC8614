@@ -225,19 +225,6 @@ layer of the last Transformer block are trainable.
 | Spam weight | 6.4657 |
 | Trainable parameters | 3074 |
 
-### Correction of the original notebook
-
-In the original notebook, the classification logits
-were extracted from the last position of the input
-sequence, which could correspond to a padding token.
-
-In the corrected version, a mask identifies the
-non-padding tokens. The model then uses the logits
-of the last real token of each SMS for classification.
-
-This allows the classification head to use a more
-relevant representation of the message.
-
 ### 9.1. Reset gradients
 
 optimizer.zero_grad() clears the gradients from the
