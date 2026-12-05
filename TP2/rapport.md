@@ -395,10 +395,6 @@ This suggests that the model considers the context
 of the words rather than simply detecting specific
 keywords such as "money", "free" or "account".
 
-However, these 12 examples represent a very small
-synthetic dataset and are not sufficient to evaluate
-the generalization performance of the model.
-
 ## Conclusion
 
 In this lab, I learned how to adapt a pre-trained
