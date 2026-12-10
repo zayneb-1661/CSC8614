@@ -15,3 +15,11 @@ venv/
 /TP2/ci2.zip
 /TP2/train.csv
 /TP2/test.csv
+
+# TP3 - Downloaded weights, datasets and archives
+/TP3/gpt2_weights
+/TP3/sms_spam_collection
+/TP3/sms_spam_collection.zip
+/TP3/tp3.zip
+/TP3/train.csv
+/TP3/test.csv
