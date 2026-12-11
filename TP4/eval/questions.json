@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q1",
+    "question": "Quels sont les sujets de PFE proposés ?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q2",
+    "question": "What is the date and time of the Language Models final exam?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q3",
+    "question": "What is the deadline for submitting all the CSC8614 lab reports?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q4",
+    "question": "When is the last session of the Language Models course?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q5",
+    "question": "Which activity must be completed for the intermediate presentation?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q6",
+    "question": "Which corrected notebook was shared for TP2 Language Models?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q7",
+    "question": "Comment valider une UE ?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q8",
+    "question": "How many ECTS credits are required to progress to the second year?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q9",
+    "question": "What are the conditions for progressing to the third year?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q10",
+    "question": "What happens when an UE is not validated?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q11",
+    "question": "How is the final grade of an UE calculated?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q12",
+    "question": "What are the recommendations for using generative AI during training?",
+    "expected_doc_type": "admin_pdf"
+  }
+]

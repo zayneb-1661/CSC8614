@@ -23,3 +23,13 @@ venv/
 /TP3/tp3.zip
 /TP3/train.csv
 /TP3/test.csv
+
+# TP4 - Private documents and generated index
+/TP4/data/
+/TP4/chroma_db/
+/TP4/.venv/
+/TP4/ollama.log
+/TP4/tp4.zip
+
+# TP4 - Local execution logs
+/TP4/logs/
